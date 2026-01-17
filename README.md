@@ -216,7 +216,7 @@ MIT License
 
 ## 👨‍💻 Author
 
-**Shivansh Ajmera**
+**Suffiyan Khan**
 
 *Built as a demonstration of full-stack development, GenAI integration, and real-world interview system design.*
 
